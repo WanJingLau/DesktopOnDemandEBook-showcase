@@ -86,3 +86,6 @@ Removing a book from a personal list updates that reader's saved entry. Removing
 
 [Read the final project report (PDF)](https://drive.google.com/file/d/1VyS1x_ZCaSkhK7zeHvmUtMOE0cGEmw4N/view?usp=sharing)
 
+---
+
+Showcase text and flowcharts © 2026 Lau Wan Jing. All rights reserved.
